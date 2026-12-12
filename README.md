@@ -1,12 +1,14 @@
 # ms-chao
 
-Proyecto mínimo en Python que imprime `chao mundo` en la consola. El Dockerfile
-original se conserva; `Dockerfile.python` contiene la configuración de Python.
+Servicio HTTP mínimo en Python: responde a solicitudes GET con `chao mundo http`.
+El Dockerfile original se conserva; `Dockerfile.python` contiene la configuración
+de Python.
 
-Para construir y ejecutar la imagen Python:
+Para construir y ejecutar la imagen Python, y probar el endpoint raíz:
 
 ```sh
 docker build -f Dockerfile.python -t ms-chao .
-docker run --rm ms-chao
+docker run --rm -p 8001:8001 ms-chao
+curl http://localhost:8001/
 ```
 ms-chao-nathalyriera-afk
