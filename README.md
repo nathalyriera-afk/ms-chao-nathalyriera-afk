@@ -11,4 +11,7 @@ docker build -f Dockerfile.python -t ms-chao .
 docker run --rm -p 8001:8001 ms-chao
 curl http://localhost:8001/
 ```
+
+GitHub Actions construye la imagen en cada push a `main`; no la publica en un
+registro.
 ms-chao-nathalyriera-afk
