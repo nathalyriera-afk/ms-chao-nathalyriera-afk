@@ -11,8 +11,6 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-        name: Docker Login
-        run: docker login
       - name: Build Dockerimage
         run: docker build -t nriera84/ms-chao-imagen:${{ github.run_id}} 
       - name: Push Docker image
