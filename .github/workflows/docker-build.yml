@@ -13,4 +13,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build image
-        run: docker build --file Dockerfile.python --tag ms-chao:latest .
+        run: docker build --file Dockerfile.python --tag nriera84/ms-chao-imagen:${{ github.run_number }} .

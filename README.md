@@ -14,6 +14,6 @@ curl http://localhost:8001/
 curl http://localhost:8001/hola
 ```
 
-GitHub Actions construye la imagen en cada push a `main`; no la publica en un
-registro.
+GitHub Actions construye la imagen en cada push a `main` y la etiqueta con el
+número de ejecución (`github.run_number`); no la publica en un registro.
 ms-chao-nathalyriera-afk
