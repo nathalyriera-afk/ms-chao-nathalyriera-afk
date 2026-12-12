@@ -2,7 +2,7 @@
 FROM node:27.0.0-alpha.0.0.0-alpine3.23 AS build
 
 WORKDIR /app
-COPY package.json package-lock.json ./
+COPY package.json ./
 RUN npm install --no-audit --no-fund
 
 COPY tsconfig.json ./
