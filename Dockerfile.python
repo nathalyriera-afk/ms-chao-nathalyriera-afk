@@ -1,6 +1,9 @@
+
+## tiempo de construccion - build
 FROM python:3.13-slim
 
 WORKDIR /app
 COPY main.py .
 
+## tiempo de ejecucion - docker run 
 CMD ["python", "main.py"]
