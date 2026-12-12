@@ -1,13 +1,12 @@
-# ms-chao-nathalyriera-afk
+# ms-chao
 
-Aplicativo mínimo en TypeScript que imprime `HOLA MUNDO 2` en la consola.
-El Dockerfile utiliza dos etapas: compila TypeScript a JavaScript y luego
-ejecuta solo el resultado compilado en una imagen Node.js Alpine.
+Proyecto mínimo en Python que imprime `chao mundo` en la consola. El Dockerfile
+original se conserva; `Dockerfile.python` contiene la configuración de Python.
 
-Para construir y ejecutar la imagen Docker:
+Para construir y ejecutar la imagen Python:
 
 ```sh
-docker build -t hola-mundo-node .
-docker run --rm hola-mundo-node
+docker build -f Dockerfile.python -t ms-chao .
+docker run --rm ms-chao
 ```
 ms-chao-nathalyriera-afk
