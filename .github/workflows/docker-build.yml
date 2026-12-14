@@ -14,6 +14,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        name: Docker Login
+        uses: docker login -u nriera84 -p ${{ secrets.DOCKERHUB_PAT }}
       - name: Build Docker image
         run: docker build --file Dockerfile.python --tag nriera84/ms-chao-imagen:${{ github.run_id}} .
       - name: Push Docker image
