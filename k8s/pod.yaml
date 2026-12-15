@@ -4,10 +4,10 @@ metadata:
   name: ms-chao-pod
   namespace: vm-alumno-04
   labels:
-    app: ms-chao
+    app: ms-chao-pod
 spec:
   containers:
-    - name: ms-chao
+    - name: ms-chao-pod
       image: nriera84/ms-chao-imagen:49445672834
       ports:
         - containerPort: 8001

@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: ms-chao
+  name: ms-chao-app
   namespace: vm-alumno-04
   labels:
-    app: ms-chao
+    app: ms-chao-app
 spec:
-  replicas: 2
+  replicas: 20
   selector:
     matchLabels:
-      app: ms-chao
+      app: ms-chao-app
   template:
     metadata:
       labels:
-        app: ms-chao
+        app: ms-chao-app
     spec:
       containers:
-        - name: ms-chao
-          image: ms-chao:49347950392
+        - name: ms-chao-app
+          image: ms-chao-imagen:49347950392
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8001
