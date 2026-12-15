@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: ms-chao-app
-          image: nriera84/ms-chao-imagen:49347950392
+          image: nriera84/ms-chao-imagen:49471828567
           imagePullPolicy: IfNotPresent
           resources:
             requests:
