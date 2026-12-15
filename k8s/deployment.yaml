@@ -28,6 +28,9 @@ spec:
               memory: 2Gi
           ports:
             - containerPort: 8001
+          envFrom:
+            - configMapRef:
+                name: ms-chao-config
           livenessProbe:
             httpGet:
               path: /livez
