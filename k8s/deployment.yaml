@@ -6,7 +6,7 @@ metadata:
   labels:
     app: ms-chao-app
 spec:
-  replicas: 20
+  replicas: 1
   selector:
     matchLabels:
       app: ms-chao-app
@@ -19,5 +19,13 @@ spec:
         - name: ms-chao-app
           image: nriera84/ms-chao-imagen:49347950392
           imagePullPolicy: IfNotPresent
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+            limits:
+              cpu: 1000m
+              memory: 2Gi
           ports:
             - containerPort: 8001
+         
