@@ -2,7 +2,7 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: ms-chao-config
-  namespace: vm-alumno-04
+  namespace: nriera-2-dev
 data:
   PORT: "8001"
   APP_ENV: "production"

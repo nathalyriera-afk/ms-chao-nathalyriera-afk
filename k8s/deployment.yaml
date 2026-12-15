@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: ms-chao-app
-  namespace: vm-alumno-04
+  namespace: nriera-2-dev
   labels:
     app: ms-chao-app
 spec:

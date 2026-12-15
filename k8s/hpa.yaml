@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: ms-chao-hpa
-  namespace: vm-alumno-04
+  namespace: nriera-2-dev
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
