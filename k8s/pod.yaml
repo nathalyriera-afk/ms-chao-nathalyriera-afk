@@ -8,6 +8,6 @@ metadata:
 spec:
   containers:
     - name: ms-chao
-      image: "nriera84/ms-chao-imagen:49445672834
+      image: nriera84/ms-chao-imagen:49445672834
       ports:
         - containerPort: 8001
