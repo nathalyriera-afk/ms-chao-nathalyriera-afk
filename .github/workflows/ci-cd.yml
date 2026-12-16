@@ -32,7 +32,8 @@ jobs:
 
       - name: Install OpenShift CLI
         uses: redhat-actions/openshift-tools-installer@v1
-
+        with:
+          version: "4"
       - name: Login and deploy to OpenShift
         run: |
           oc login "${{ secrets.OPENSHIFT_SERVER }}" \
